@@ -278,7 +278,7 @@ const AboutSection = () => (
       
       <div className="mt-32 grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-6 border-y border-white/[0.05] py-24">
         <AnimatedCounter target="2" label="National Finals" suffix="+" />
-        <AnimatedCounter target="7" label="Major Projects" />
+        <AnimatedCounter target="8" label="Major Projects" />
         <AnimatedCounter target="94" label="SDG Model Macro F1" suffix="%" />
         <AnimatedCounter target="50" label="Audience Uplift" suffix="%" />
       </div>
@@ -448,8 +448,9 @@ const ProjectsSection = () => {
     { num: "03", status: "COMPLETED", tech: "TensorFlow · MobileNetV2 · FastAPI · Next.js", title: "BananaSense AI", desc: "Banana ripeness classifier (Unripe, Ripe, Overripe) using MobileNetV2 transfer learning. Served through a FastAPI backend with a Next.js dashboard for history and analytics. Deployed on Render and Vercel.", metric: "About 97% validation accuracy from the training run.", link: "https://github.com/Ankitnotnani/banana-sense-ai" },
     { num: "04", status: "COMPLETED", tech: "NLP · FastAPI · scikit-learn · HTML/JS", title: "IDEACT", desc: "Maps hackathon problem statements to the 17 UN SDGs with an NLP and Logistic Regression pipeline, then generates project ideas with tech stack suggestions and a week-by-week roadmap.", metric: "94.12% macro F1 on its own generated 510-problem dataset.", link: "https://github.com/Ankitnotnani/IDEACT" },
     { num: "05", status: "NASA FINALS", tech: "React · TypeScript · IoT · FastAPI", title: "ChronoClime", desc: "Designed the Activity Climate Index Score (ACIS) — a personalised activity-centric weather risk metric. Integrated ESP8266 IoT gateway and AI chatbot.", metric: "Grand Finalist — NASA Space Apps Challenge 2025.", link: "https://github.com/Ankitnotnani/ChronoClime" },
-    { num: "06", status: "COMPLETED", tech: "ESP32 · Python · FastAPI · scikit-learn · React", title: "SIMM", desc: "Team project: ESP32 vibration and temperature data scored with an Isolation Forest, shown on a live React dashboard. My part: dashboard components, Recharts graphs, FastAPI routes and the logger-to-backend flow.", metric: "Unsupervised anomaly detection, no failure labels needed.", link: "https://github.com/Ankitnotnani/Smart-Industrial-Machine-Monitoring" },
-    { num: "07", status: "FORKED", tech: "Spring Boot · Microservices · JWT · MySQL", title: "ExamHub", desc: "Fork of an open-source online exam system: Spring Boot microservices (Auth, Exam, Result, API Gateway, Eureka) with JWT-secured routes and an Angular front end.", metric: "Forked from aastha-19/Examhub.", link: "https://github.com/Ankitnotnani/Examhub" }
+    { num: "06", status: "SIH FINALS", tech: "Raspberry Pi · React · Firebase", title: "KASA Track System", desc: "AI-powered laser QR marking system for Indian Railways. Built full lifecycle traceability syncing with UDM & TMS portals. Architected cloud backend.", metric: "Grand Finalist — Smart India Hackathon 2025.", link: "https://github.com/Ankitnotnani" },
+    { num: "07", status: "COMPLETED", tech: "ESP32 · Python · FastAPI · scikit-learn · React", title: "SIMM", desc: "Team project: ESP32 vibration and temperature data scored with an Isolation Forest, shown on a live React dashboard. My part: dashboard components, Recharts graphs, FastAPI routes and the logger-to-backend flow.", metric: "Unsupervised anomaly detection, no failure labels needed.", link: "https://github.com/Ankitnotnani/Smart-Industrial-Machine-Monitoring" },
+    { num: "08", status: "FORKED", tech: "Spring Boot · Microservices · JWT · MySQL", title: "ExamHub", desc: "Fork of an open-source online exam system: Spring Boot microservices (Auth, Exam, Result, API Gateway, Eureka) with JWT-secured routes and an Angular front end.", metric: "Forked from aastha-19/Examhub.", link: "https://github.com/Ankitnotnani/Examhub" }
   ];
 
   return (
