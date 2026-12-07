@@ -405,11 +405,11 @@ const ToolsSection = () => {
     },
     {
       name: "WEB & BACKEND",
-      skills: ["FastAPI", "REST APIs", "React.js (basic)", "Next.js (basic)", "Spring Boot (basic)", "Flask", "Tailwind CSS"]
+      skills: ["FastAPI", "REST APIs", "React.js (basic)", "Next.js (basic)", "Spring Boot (basic)", "Tailwind CSS"]
     },
     {
       name: "TOOLS & HARDWARE",
-      skills: ["Git/GitHub", "Docker (basic)", "MySQL", "SQLite", "MongoDB", "Render", "Vercel", "AWS (basic)", "Raspberry Pi", "Coral Edge TPU", "ESP8266"]
+      skills: ["Git/GitHub", "Docker (basic)", "MySQL", "SQLite", "Render", "Vercel", "AWS (basic)", "Raspberry Pi", "Coral Edge TPU", "ESP8266"]
     }
   ];
 
