@@ -333,7 +333,7 @@ const WorkSection = () => {
         "Built BananaSense AI, a MobileNetV2 image classifier with a web demo frontend.",
         "Proposed an offline desktop app with switchable TFLite models for drone-based crop detection."
       ],
-      link: "/certs/empyrean-offer-letter.pdf"
+      link: "/certs/empyrean-internship-certificate.pdf"
     },
     {
       date: "2025", type: "INTERNSHIP",
