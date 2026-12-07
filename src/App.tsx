@@ -546,7 +546,7 @@ const ContactSection = () => (
           </FadeIn>
           <FadeIn delay={0.1}>
             <p className="text-[#8b92b2] font-light text-base md:text-lg leading-relaxed mb-16">
-              I'm actively seeking AI/ML and backend software engineering opportunities. Whether it's a role, a collaboration, or just a good technical discussion—reach out. The best opportunities start with a simple message.
+              I'm actively looking for a full-time role in AI/ML or backend software engineering. Whether it's a role, a collaboration, or just a good technical discussion, reach out. The best opportunities start with a simple message.
             </p>
           </FadeIn>
         </div>
