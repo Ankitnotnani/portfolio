@@ -291,8 +291,8 @@ const JourneySection = () => {
     { year: "2021", title: "Foundation Set", desc: "Class X ICSE — 91%. First encounter with structured learning and problem-solving at St. George's College, Agra." },
     { year: "2023", title: "Found My Edge", desc: "B.Tech CSE (AI & ML) at UPES Dehradun. Python, data structures, and the realization that code is a tool for understanding and not just building. Selected for Alpha Batch programming tier." },
     { year: "2024", title: "First Real Impact", desc: "Built ExamHub online platform. Completed a Social Internship at Chhanv Foundation, digitizing records and supporting campaigns for acid attack survivors." },
-    { year: "2025", title: "Community & Leadership", desc: "Associate Secretary at Avishkarnam Literary Club. Managed a 100-member team and led end-to-end execution of the Ukti fest for 5,000+ students. Former PR Head at Pratibimb Photography Club." },
-    { year: "2026", title: "Building Forward", desc: "AI & ML Project Intern at Empyrean Consultancy Services designing CV models. Appointed SEE Ambassador at UPES, acting as a bridge for 10,000+ students." },
+    { year: "2025", title: "Community & Leadership", desc: "Associate Secretary at Avishkarnam Literary Club. Managed a 100-member team and led end-to-end execution of the Ukti fest for 5,000+ students. Organizer of the Ukti, Uurja and Spandan university fests. Former Head of PR & Sponsorship at Pratibimb Photography Club." },
+    { year: "2026", title: "Building Forward", desc: "AI & ML Project Intern at Empyrean Consultancy Services, building BananaSense AI. Appointed SEE Ambassador at UPES, acting as a bridge for 10,000+ students." },
     { year: "NEXT →", title: "What's Ahead", desc: "Seeking full-time roles where data, engineering, and impact intersect. Ready to contribute at scale." }
   ];
 
@@ -330,9 +330,8 @@ const WorkSection = () => {
       date: "2026", type: "INTERNSHIP",
       title: "AI & ML Project Intern", company: "Empyrean Consultancy Services",
       points: [
-        "Designing computer vision models for automated object readiness detection.",
-        "Developing real-time inference software utilizing drone imagery.",
-        "End-to-end ML pipeline optimization and evaluation."
+        "Built BananaSense AI, a MobileNetV2 image classifier with a web demo frontend.",
+        "Proposed an offline desktop app with switchable TFLite models for drone-based crop detection."
       ],
       link: "/certs/empyrean-offer-letter.pdf"
     },
@@ -340,9 +339,9 @@ const WorkSection = () => {
       date: "2025", type: "INTERNSHIP",
       title: "Tech & Social Media Intern", company: "Binary Keeda",
       points: [
-        "Scaled audience engagement via data-backed content mapping strategies.",
-        "Achieved a 50% uplift in core engagement metrics.",
-        "Managed cross-platform media distribution and analytics."
+        "Drove social media strategy, raising audience engagement by 50% within two months.",
+        "Maintained backend technical documentation.",
+        "Co-produced podcast scripts with engineers."
       ],
       link: "/certs/binarykeeda-internship-certificate.pdf"
     },
@@ -398,19 +397,19 @@ const ToolsSection = () => {
   const categories = [
     {
       name: "PROGRAMMING",
-      skills: ["Python", "Java", "C", "C++", "JavaScript", "TypeScript", "HTML/CSS"]
+      skills: ["Python", "Java", "SQL", "JavaScript (basic)", "TypeScript (basic)", "HTML/CSS"]
     },
     {
       name: "ML / AI",
-      skills: ["TensorFlow/Keras", "OpenCV", "MobileNetV2", "Scikit-learn", "NLP", "Pandas", "NumPy"]
+      skills: ["LLMs", "RAG (FAISS)", "QLoRA (basic)", "TensorFlow/Keras", "MobileNetV2", "Neural Networks", "Scikit-learn", "NLP", "Pandas", "NumPy", "Data Pipelines (basic)", "Data Cleaning", "Aggregation"]
     },
     {
       name: "WEB & BACKEND",
-      skills: ["React.js", "FastAPI", "Spring Boot", "Flask", "Tailwind CSS", "REST APIs"]
+      skills: ["FastAPI", "REST APIs", "React.js (basic)", "Next.js (basic)", "Spring Boot (basic)", "Flask", "Tailwind CSS"]
     },
     {
       name: "TOOLS & HARDWARE",
-      skills: ["Git/GitHub", "Docker", "MongoDB", "MySQL", "Raspberry Pi", "Coral Edge TPU", "ESP8266"]
+      skills: ["Git/GitHub", "Docker (basic)", "MySQL", "SQLite", "MongoDB", "Render", "Vercel", "AWS (basic)", "Raspberry Pi", "Coral Edge TPU", "ESP8266"]
     }
   ];
 
@@ -444,12 +443,14 @@ const ToolsSection = () => {
 
 const ProjectsSection = () => {
   const projects = [
-    { num: "01", status: "COMPLETED", tech: "MobileNetV2 · FastAPI · React", title: "BananaSense AI", desc: "Multi-class banana ripeness classifier built with MobileNetV2 transfer learning on a custom image dataset. Served via FastAPI REST API with a React frontend.", metric: "End-to-end pipeline from dataset curation to deployed inference.", link: "https://github.com/Ankitnotnani/banana-sense-ai" },
-    { num: "02", status: "COMPLETED", tech: "NLP · FastAPI · React · MongoDB", title: "IDEACT", desc: "AI platform mapping hackathon problem statements to all 17 UN SDGs using NLP. Outputs feasibility-scored project ideas with tech stack recommendations.", metric: "94.12% F1-Macro score across all 17 UN SDG categories.", link: "https://github.com/Ankitnotnani/IDEACT" },
-    { num: "03", status: "NASA FINALS", tech: "React · TypeScript · IoT · FastAPI", title: "ChronoClime", desc: "Designed the Adverse Condition Impact Score (ACIS) — a personalised activity-centric weather risk metric. Integrated ESP8266 IoT gateway and AI chatbot.", metric: "Grand Finalist — NASA Space Apps Challenge 2025.", link: "https://github.com/Ankitnotnani/ChronoClime" },
-    { num: "04", status: "SIH FINALS", tech: "Raspberry Pi · React · Firebase", title: "KASA Track System", desc: "AI-powered laser QR marking system for Indian Railways. Built full lifecycle traceability syncing with UDM & TMS portals. Architected cloud backend.", metric: "Grand Finalist — Smart India Hackathon 2025.", link: "https://github.com/Ankitnotnani" },
-    { num: "05", status: "COMPLETED", tech: "IoT · Python · Machine Learning", title: "SIMM", desc: "Real-time Smart Industrial Machine Monitoring system leveraging predictive analytics to detect anomalies and forecast maintenance needs.", metric: "Enhanced operational efficiency through predictive maintenance.", link: "https://github.com/Ankitnotnani/Smart-Industrial-Machine-Monitoring" },
-    { num: "06", status: "COMPLETED", tech: "Spring Boot · Microservices · JWT", title: "ExamHub", desc: "Distributed online exam system with 5 Spring Boot microservices (Auth, Exam, Result, API Gateway, Eureka). Implemented JWT-based role-based access control.", metric: "Production-grade microservices architecture.", link: "https://github.com/Ankitnotnani/Examhub" }
+    { num: "01", status: "COMPLETED", tech: "Python · FastAPI · React · FAISS · QLoRA · Groq", title: "AgriSense-LLM", desc: "Bilingual (English/Hindi) farm advisory assistant using RAG over 12 agronomy documents (FAISS) with safety filters. Deployed on Render and Vercel with a Groq-hosted LLM.", metric: "QLoRA fine-tune of Llama 3.1 8B on 640 synthetic records: loss 1.57 to 0.08.", link: "https://github.com/Ankitnotnani/AgriSense-LLM" },
+    { num: "02", status: "COMPLETED", tech: "Python · FastAPI · LiteLLM · React · SQLite · Docker", title: "Echo", desc: "LLM chat app with multi-key API failover across Gemini and Groq, a SHA-256-keyed response cache, and pytest coverage. Deployed on Render and Vercel.", metric: "30+ pytest tests; automatic failover between providers.", link: "https://github.com/Ankitnotnani/Echo" },
+    { num: "03", status: "COMPLETED", tech: "TensorFlow · MobileNetV2 · FastAPI · Next.js", title: "BananaSense AI", desc: "Multi-class banana ripeness classifier built with MobileNetV2 transfer learning on a custom image dataset. Served via FastAPI REST API with a Next.js web frontend and analytics dashboard.", metric: "End-to-end pipeline from dataset curation to deployed inference.", link: "https://github.com/Ankitnotnani/banana-sense-ai" },
+    { num: "04", status: "COMPLETED", tech: "NLP · FastAPI · React · MongoDB", title: "IDEACT", desc: "AI platform mapping hackathon problem statements to all 17 UN SDGs using NLP. Outputs feasibility-scored project ideas with tech stack recommendations.", metric: "94.12% F1-Macro score across all 17 UN SDG categories.", link: "https://github.com/Ankitnotnani/IDEACT" },
+    { num: "05", status: "NASA FINALS", tech: "React · TypeScript · IoT · FastAPI", title: "ChronoClime", desc: "Designed the Adverse Condition Impact Score (ACIS) — a personalised activity-centric weather risk metric. Integrated ESP8266 IoT gateway and AI chatbot.", metric: "Grand Finalist — NASA Space Apps Challenge 2025.", link: "https://github.com/Ankitnotnani/ChronoClime" },
+    { num: "06", status: "SIH FINALS", tech: "Raspberry Pi · React · Firebase", title: "KASA Track System", desc: "AI-powered laser QR marking system for Indian Railways. Built full lifecycle traceability syncing with UDM & TMS portals. Architected cloud backend.", metric: "Grand Finalist — Smart India Hackathon 2025.", link: "https://github.com/Ankitnotnani" },
+    { num: "07", status: "COMPLETED", tech: "IoT · Python · Machine Learning", title: "SIMM", desc: "Real-time Smart Industrial Machine Monitoring system leveraging predictive analytics to detect anomalies and forecast maintenance needs.", metric: "Enhanced operational efficiency through predictive maintenance.", link: "https://github.com/Ankitnotnani/Smart-Industrial-Machine-Monitoring" },
+    { num: "08", status: "COMPLETED", tech: "Spring Boot · Microservices · JWT", title: "ExamHub", desc: "Distributed online exam system with 5 Spring Boot microservices (Auth, Exam, Result, API Gateway, Eureka). Implemented JWT-based role-based access control.", metric: "Production-grade microservices architecture.", link: "https://github.com/Ankitnotnani/Examhub" }
   ];
 
   return (
